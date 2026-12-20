@@ -1,0 +1,12 @@
+{
+  "id": "thumbquill",
+  "name": "Thumbquill",
+  "description": "A local dictation overlay for DankMaterialShell.",
+  "version": "0.1.0",
+  "author": "Thumbquill contributors",
+  "type": "daemon",
+  "capabilities": ["dictation-overlay"],
+  "component": "./Thumbquill.qml",
+  "icon": "dark_mode",
+  "requires_dms": ">=2.1.2"
+}

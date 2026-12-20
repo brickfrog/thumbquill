@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+/HANDOFF.local.md
+*.gguf
+*.wav

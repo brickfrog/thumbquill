@@ -1,0 +1,12 @@
+[Unit]
+Description=Thumbquill local dictation worker
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/thumbquill serve
+RuntimeDirectory=thumbquill
+RuntimeDirectoryMode=0700
+
+[Install]
+WantedBy=graphical-session.target
