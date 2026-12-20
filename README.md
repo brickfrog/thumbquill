@@ -67,3 +67,7 @@ systemctl --user enable --now "$PWD/systemd/thumbquill.service"
 Run the focus and recording regression tests with `uv run --locked python -m unittest discover -s tests`.
 
 Try the temporary binding in T3, Slack, a terminal, and the ChatGPT XWayland window before switching the mouse binding.
+
+## License
+
+Thumbquill's original code is distributed under the [MIT License](LICENSE). See the model and portrait credits above for their respective terms.

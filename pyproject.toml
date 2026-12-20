@@ -6,6 +6,8 @@ build-backend = "uv_build"
 name = "thumbquill"
 version = "0.1.0"
 description = "Local dictation for DankMaterialShell"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = ["transcribe-cpp==0.6.0"]
 
